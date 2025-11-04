@@ -5,7 +5,7 @@
     "spacing": 4,
 
     "modules-left": ["sway/workspaces", "sway/window"],
-    "modules-center": ["clock"],
+    "modules-center": ["clock#date", "clock#time"],
     "modules-right": ["pulseaudio", "network", "cpu", "memory", "temperature", "battery", "tray"],
 
     "sway/workspaces": {
@@ -34,11 +34,15 @@
         "spacing": 10
     },
 
-    "clock": {
-        "timezone": "America/New_York",
+    "clock#date": {
         "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
-        "format": "{:%Y-%m-%d %H:%M}",
+        "format": "{:%Y-%m-%d}",
         "format-alt": "{:%A, %B %d, %Y}"
+    },
+
+    "clock#time": {
+        "format": "{:%H:%M}",
+        "format-alt": "{:%H:%M:%S}"
     },
 
     "cpu": {
